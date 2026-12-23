@@ -1,0 +1,6 @@
+{
+  "name": "Gleaf Enterprises",
+  "description": "Leading integrated solutions in electronics, fintech, portfolio management services, electric vehicles, and corporate IT services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
